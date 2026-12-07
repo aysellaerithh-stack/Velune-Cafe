@@ -1,0 +1,244 @@
+<!-- VELUNE DESSERT CAFE — satu file HTML. WordPress: tempel ke blok "Custom HTML" atau Code Snippets/Elementor HTML widget. -->
+<div id="vl">
+<style>
+#vl{--n:#17297a;--n2:#0f1c58;--y:#fff98a;--o:#f5a623;--w:#fff;font-family:'Poppins','Segoe UI',system-ui,sans-serif;color:#fff;background:var(--n);min-height:100vh;line-height:1.5;box-sizing:border-box;position:relative;overflow-x:hidden}
+#vl *{box-sizing:border-box;margin:0}
+#vl button,#vl input,#vl select,#vl textarea{font:inherit}
+#vl .s{display:none;padding:24px 5vw 110px;max-width:1200px;margin:auto;animation:f .35s}
+#vl .s.on{display:block}
+@keyframes f{from{opacity:0;transform:translateY(8px)}}
+#vl h1{font-size:clamp(1.8rem,5vw,3.2rem);line-height:1.15}
+#vl h2{font-size:clamp(1.4rem,3.5vw,2rem);margin-bottom:14px}
+#vl .c{text-align:center}
+#vl .btn{background:var(--y);color:var(--n);border:0;border-radius:99px;padding:11px 22px;font-weight:700;cursor:pointer;transition:transform .15s}
+#vl .btn:hover{transform:scale(1.04)}
+#vl .btn.g{background:transparent;color:#fff;border:2px solid var(--y)}
+#vl .btn.sm{padding:6px 14px;font-size:.85rem}
+#vl .btn:focus-visible,#vl input:focus-visible{outline:3px solid var(--o)}
+#vl .nav{display:none;position:sticky;top:0;z-index:20;background:var(--y);padding:8px 3vw;gap:6px;overflow-x:auto;align-items:center}
+#vl .nav.on{display:flex}
+#vl .nav a{color:var(--n);font-weight:600;padding:6px 14px;border-radius:99px;cursor:pointer;white-space:nowrap;font-size:.9rem}
+#vl .nav a:hover{background:var(--n);color:var(--y)}
+#vl .nav b{color:var(--n);margin-right:auto;white-space:nowrap}
+#vl .card{background:#fff;color:var(--n);border-radius:18px;padding:18px}
+#vl .box{background:var(--y);color:var(--n);border-radius:24px;padding:28px;margin:30px 0}
+#vl .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+#vl .p{text-align:center}
+#vl .em{font-size:3.4rem;background:#eef0ff;border-radius:14px;padding:12px;margin-bottom:8px;cursor:pointer}
+#vl .p small{color:#667}
+#vl .q{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:8px}
+#vl .q button{width:34px;height:34px;border-radius:50%;border:0;background:var(--n);color:#fff;font-size:1.2rem;cursor:pointer}
+#vl .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+#vl .tabs .btn{opacity:.6}#vl .tabs .on{opacity:1}
+#vl label{display:block;margin:12px 0 4px;font-size:.9rem}
+#vl input,#vl select,#vl textarea{width:100%;padding:11px 14px;border-radius:10px;border:0;color:var(--n);background:#fff}
+#vl .form{max-width:440px;margin:auto}
+#vl .hero{min-height:60vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px;background:radial-gradient(circle at 80% 20%,#2b44b0,transparent 50%);border-radius:24px;padding:30px}
+#vl .moon{font-size:5rem;animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px) rotate(6deg)}}
+#vl details{background:#fff;color:var(--n);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+#vl summary{font-weight:700;cursor:pointer}
+#vl .bar{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:var(--y);color:var(--n);border-radius:99px;padding:10px 12px 10px 22px;display:none;gap:14px;align-items:center;z-index:30;box-shadow:0 6px 20px #0006;width:max-content;max-width:94vw}
+#vl .bar.on{display:flex}
+#vl .row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed #ccd}
+#vl .tot{font-weight:800;font-size:1.2rem}
+#vl .mod{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+#vl .mod.on{display:flex}
+#vl .mod .card{max-width:420px;width:100%;max-height:90vh;overflow:auto}
+#vl .road{position:relative;height:110px;background:#0f1c58;border-radius:16px;margin:16px 0;overflow:hidden}
+#vl .road:before{content:"";position:absolute;left:0;right:0;top:62px;border-top:4px dashed var(--y)}
+#vl .drv{position:absolute;top:18px;left:2%;font-size:2.6rem;transition:left 1.2s linear;transform:scaleX(-1)}
+#vl .drv.run{animation:b .5s infinite alternate}
+@keyframes b{to{margin-top:-5px}}
+#vl .home{position:absolute;right:10px;top:20px;font-size:2.4rem}
+#vl .st{display:flex;gap:8px;flex-wrap:wrap}
+#vl .st span{flex:1;min-width:120px;text-align:center;padding:10px;border-radius:12px;background:#ffffff22}
+#vl .st .d{background:var(--y);color:var(--n);font-weight:700}
+#vl .star{font-size:2.2rem;cursor:pointer;color:#ccd;background:none;border:0}
+#vl .star.on{color:var(--o)}
+#vl .err{color:#ffb4b4;font-size:.85rem;min-height:1.2em}
+#vl .pay{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+#vl .pay .btn{background:#fff;color:var(--n);border:3px solid #fff}
+#vl .pay .sel{border-color:var(--o)}
+#vl #qr{display:flex;justify-content:center;padding:14px;background:#fff;border-radius:14px;margin:12px auto;width:fit-content}
+@media(max-width:600px){#vl .box{padding:18px}#vl .grid{grid-template-columns:repeat(2,1fr);gap:10px}#vl .card{padding:12px}}
+@media(prefers-reduced-motion:reduce){#vl *{animation:none!important;transition:none!important}}
+</style>
+
+<nav class="nav" id="nav"><b>🌙 Velune</b>
+<a data-c="go('home')">Home</a><a data-c="go('home','menu')">Menu</a><a data-c="go('home','custom')">Custom</a><a data-c="go('cart')">Keranjang</a><a data-c="go('track')">Lacak</a><a data-c="go('review')">Review</a><a data-c="go('faq')">Bantuan</a><a data-c="out()">Keluar</a></nav>
+
+<!-- FAQ / TUTORIAL -->
+<section class="s on" id="faq">
+<div class="hero"><div class="moon">🌙</div><h1>Selamat Datang di Velune Dessert Cafe ✨</h1><p>Panduan singkat memesan dessert favoritmu — baca dulu, lalu mulai.</p></div>
+<div class="box"><h2>Cara memakai website</h2><ol style="padding-left:20px">
+<li>Daftar akun atau masuk (bisa dengan Google).</li><li>Pilih menu, tekan + / − untuk jumlah, tekan gambar untuk detail.</li><li>Buka Keranjang, isi alamat (kecamatan, kelurahan, alamat detail).</li><li>Pilih pembayaran: E-Wallet, Bank, atau QRIS.</li><li>Pantau driver di halaman Lacak, lalu beri review.</li></ol></div>
+<h2>FAQ</h2>
+<details><summary>Apakah ada minimum pembelian untuk Blind Box?</summary><p>Blind Box Menu: minimal Rp150.000 untuk 3 tingkat (common, rare, secret). Blind Box Maskot: minimal Rp300.000.</p></details>
+<details><summary>Bagaimana cara pesan custom?</summary><p>Buka bagian Custom di Home, pilih paket lalu kirim lewat website, WhatsApp, atau Gmail. Pesan minimal H-7 acara.</p></details>
+<details><summary>Pembayaran apa saja yang tersedia?</summary><p>Semua E-Wallet, transfer Bank, dan QRIS.</p></details>
+<details><summary>Wilayah pengiriman?</summary><p>Kota Tangerang, Kabupaten Tangerang, dan Tangerang Selatan.</p></details>
+<div class="c" style="margin-top:24px"><button class="btn" data-c="go('auth');tab('reg')">Sign Up</button> <button class="btn g" data-c="go('auth');tab('log')">Login</button></div>
+</section>
+
+<!-- AUTH -->
+<section class="s" id="auth"><div class="form card" style="color:var(--n);background:#ffffff14;color:#fff">
+<h2 id="at">Buat akun baru</h2>
+<button class="btn" style="width:100%;background:#fff" data-c="google()">🇬 Lanjutkan dengan Google</button>
+<p class="c" style="margin:12px 0;opacity:.8">atau dengan email</p>
+<div id="rn"><label>Nama lengkap</label><input id="nm" placeholder="Masukkan nama lengkap kamu"></div>
+<label>Alamat email</label><input id="em" type="email" placeholder="nama@email.com">
+<label>Kata sandi</label><input id="pw" type="password" placeholder="Minimal 6 karakter">
+<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="sk" style="width:auto"> <span id="skt">Saya menyetujui Syarat &amp; Ketentuan serta Kebijakan Privasi.</span></label>
+<p class="err" id="er"></p>
+<button class="btn" style="width:100%" id="ab" data-c="auth()">Buat akun</button>
+<p class="c" style="margin-top:12px"><span id="sw">Sudah punya akun?</span> <a style="color:var(--y);cursor:pointer;font-weight:700" data-c="swap()" id="sl">Masuk di sini</a></p>
+</div></section>
+
+<!-- HOME -->
+<section class="s" id="home">
+<div class="hero"><div class="moon">🌙</div><h1>Good Dessert,<br>Sweeter Surprises</h1><p style="max-width:560px">Dari hidangan kecil untuk diri sendiri sampai hadiah untuk orang tersayang, Velune menyiapkan dessert yang dibuat dengan teliti dan disajikan dengan cantik.</p><button class="btn" data-c="sc('menu')">Lihat menu</button></div>
+<div class="box"><h2>About Us</h2><p>Velune Dessert hadir karena kecintaan kami pada dessert yang dibuat sepenuh hati. Tempat yang cozy cocok untuk berkumpul bersama teman atau orang tersayang, dengan bahan pilihan dan perpaduan rasa yang seimbang, tidak terlalu manis sehingga tidak membuat guilty.</p>
+<p style="margin-top:10px">🎁 <b>Blind Box Menu</b> — min. Rp150.000, dapat blind box menu random. 🧸 <b>Blind Box Maskot</b> — min. Rp300.000, dapat plushie maskot Velune (common, rare, secret).</p></div>
+<h2 id="menu">Our Product</h2>
+<div class="tabs" id="tabs"></div><div class="grid" id="pg"></div>
+
+<div class="box" id="custom"><h2>Custom — dibuat hanya untukmu 🎂</h2>
+<p>Harga awal dan bisa berubah sesuai ukuran, desain, dan permintaan. Pesan minimal H-7 acara.</p>
+<div class="grid" style="margin-top:14px">
+<div class="card"><b>Velune Spark</b><p>Mulai Rp75.000 — momen kecil: hadiah pribadi, kejutan, sederhana.</p></div>
+<div class="card"><b>Velune Glow</b><p>Mulai Rp150.000 — lebih besar &amp; aesthetic: ulang tahun, wisuda, wedding.</p></div>
+<div class="card"><b>Velune Radiance</b><p>Mulai Rp350.000/paket — acara bersama, arisan, kantor, keluarga.</p></div></div>
+<p style="margin:16px 0 8px"><b>Pesan custom lewat:</b></p>
+<button class="btn" style="background:var(--n);color:var(--y)" data-c="mod('cw')">🌐 Website</button>
+<button class="btn" style="background:var(--n);color:var(--y)" data-c="wa()">💬 WhatsApp</button>
+<button class="btn" style="background:var(--n);color:var(--y)" data-c="gm()">✉️ Gmail</button></div>
+
+<h2 id="contact">Contact</h2>
+<p>📱 +62 881-0114-13207 · 📷 velunedessertcafe · ✉️ velunedessertcafe@gmail.com</p>
+</section>
+
+<!-- CART -->
+<section class="s" id="cart"><h2>Keranjang &amp; Pengiriman</h2>
+<div class="card" id="cl"></div>
+<div class="card" style="margin-top:16px"><b>Mau diantar ke mana?</b>
+<label>Wilayah</label><select id="wl"><option>Kota Tangerang</option><option>Kabupaten Tangerang</option><option>Tangerang Selatan</option></select>
+<label>Kecamatan</label><input id="kc" placeholder="Contoh: Pasar Kemis">
+<label>Kelurahan</label><input id="kl" placeholder="Contoh: Sukaasih">
+<label>Alamat detail</label><textarea id="ad" rows="3" placeholder="Jalan, nomor rumah, patokan"></textarea>
+<p class="err" id="ce"></p>
+<button class="btn" data-c="toPay()">Lanjut ke pembayaran</button></div></section>
+
+<!-- PAY -->
+<section class="s" id="pay"><h2>Pembayaran</h2>
+<div class="card" id="ps"></div>
+<div class="tabs" style="margin-top:16px"><button class="btn on" data-c="pt('ew',this)">E-Wallet</button><button class="btn" data-c="pt('bk',this)">Bank</button><button class="btn" data-c="pt('qr',this)">QRIS</button></div>
+<div id="pm"></div></section>
+
+<!-- TRACK -->
+<section class="s" id="track"><h2>Lacak Pesanan</h2>
+<div class="card" id="ti" style="margin-bottom:12px">Belum ada pesanan aktif.</div>
+<div class="st" id="st"><span>👩‍🍳 Disiapkan</span><span>🍰 Sudah dibuat</span><span>🛵 Diantar</span><span>🏠 Sampai</span></div>
+<div class="road"><div class="drv" id="dv">🛵</div><div class="home">🏠</div></div>
+<button class="btn" data-c="go('review')">Beri review</button></section>
+
+<!-- REVIEW -->
+<section class="s" id="review"><h2>Testimoni &amp; Rating</h2>
+<div class="card form" style="max-width:520px"><div id="stars"></div>
+<label>Nama</label><input id="rnm"><label>Ceritakan pengalamanmu</label><textarea id="rt" rows="3"></textarea>
+<p class="err" id="re"></p><button class="btn" data-c="rev()">Kirim review</button></div>
+<div class="grid" id="rl" style="margin-top:20px"></div></section>
+
+<div class="bar" id="bar"><span id="bt"></span><button class="btn sm" style="background:var(--n);color:var(--y)" data-c="go('cart')">Keranjang</button></div>
+
+<div class="mod" id="m-d"><div class="card c" id="dc"></div></div>
+<div class="mod" id="m-cw"><div class="card"><h2>Pesan custom via website</h2>
+<label>Nama</label><input id="cn"><label>Paket</label><select id="cp"><option>Velune Spark (mulai Rp75.000)</option><option>Velune Glow (mulai Rp150.000)</option><option>Velune Radiance (mulai Rp350.000)</option></select>
+<label>Tanggal acara</label><input type="date" id="cd"><label>Detail custom</label><textarea id="cx" rows="3" placeholder="Tema, ucapan, rasa, jumlah"></textarea>
+<p class="err" id="cr"></p><button class="btn" data-c="cs()">Kirim pesanan</button> <button class="btn g" style="color:var(--n);border-color:var(--n)" data-c="mod('cw',0)">Tutup</button></div></div>
+<div class="mod" id="m-ok"><div class="card" id="ok"></div></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},R=function(n){return 'Rp'+n.toLocaleString('id-ID')};
+var WA='62881011413207',MAIL='velunedessertcafe@gmail.com';
+var D={Coffee:['☕','Kopi pilihan dengan karakter khas Velune.',[['Espresso',15],['Americano',18],['Coffee Latte',22],['Cappuccino',22],['Brown Sugar Coffee',25],['Mocha',28],['Affogato',22],['Edible Coffee Cup',35]]],
+Matcha:['🍵','Matcha earthy dengan sedikit pahit khas teh hijau.',[['Pure Matcha',60],['Matcha Latte',62],['Strawberry Matcha',65],['Choco Matcha',67],['Dirty Matcha',68],['Mango Matcha',69],['Coconut Matcha',69],['Ube Matcha',70]]],
+Choux:['🥐','Choux crunchy di luar, krim lembut di dalam.',[['Crispy Vanilla Choux',12],['Crispy Strawberry Choux',14],['Crispy Matcha Choux',15],['Crispy Mocha Choux',15],['Crispy Choco Choux',15],['Crispy Ube Choux',17],['Crispy Biscoff Choux',19],['Crispy Pistachio Kunafa Choux',22]]],
+Cheesecake:['🍰','Cheesecake creamy dengan tekstur lembut dan balance rasa.',[['Original Cheesecake',50],['Strawberry Cheesecake',54],['Choco Cheesecake',55],['Matcha Cheesecake',57],['Blueberry Cheesecake',60],['Biscoff Cheesecake',62],['Burnt Cheesecake',63],['Brownies Cheesecake',66]]]};
+var cat='Coffee',cart={},mode='reg',rate=0,order=null,tm=[];
+function J(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function S(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var user=J('vl_me',null);
+window.go=function(id,t){document.querySelectorAll('#vl .s').forEach(function(s){s.classList.remove('on')});
+ if(!user){if(id!='faq'){if(id!='auth')id='auth'}}
+ $(id).classList.add('on');$('nav').classList.toggle('on',user?(id!='faq'?id!='auth':false):false);
+ if(id=='cart')rc();if(id=='review')rr();if(id=='track')trk();
+ window.scrollTo({top:$('vl').offsetTop});if(t)setTimeout(function(){sc(t)},60);};
+window.sc=function(i){$(i).scrollIntoView({behavior:'smooth'})};
+window.tab=function(m){mode=m;window.mode=m;var r=m=='reg';$('at').textContent=r?'Buat akun baru':'Selamat datang lagi';$('rn').style.display=r?'':'none';$('skt').parentNode.style.display=r?'flex':'none';$('ab').textContent=r?'Buat akun':'Masuk';$('sw').textContent=r?'Sudah punya akun?':'Belum punya akun?';$('sl').textContent=r?'Masuk di sini':'Daftar sekarang';$('er').textContent=''};
+window.tab('reg');window.mode=mode;
+window.auth=function(){var e=$('em').value.trim().toLowerCase(),p=$('pw').value,u=J('vl_users',{});
+ if(!/^\S+@\S+\.\S+$/.test(e))return $('er').textContent='Format email belum benar.';
+ if(p.length<6)return $('er').textContent='Kata sandi minimal 6 karakter.';
+ if(mode=='reg'){if(!$('nm').value.trim())return $('er').textContent='Nama lengkap wajib diisi.';
+  if(!$('sk').checked)return $('er').textContent='Centang persetujuan syarat & ketentuan.';
+  if(u[e])return $('er').textContent='Email sudah terdaftar. Silakan masuk.';
+  u[e]={n:$('nm').value.trim(),p:btoa(p)};S('vl_users',u);}
+ else{if(!u[e]||u[e].p!=btoa(p))return $('er').textContent='Email atau kata sandi salah.';}
+ login(e,u[e].n)};
+window.google=function(){var e=prompt('Masukkan akun Google yang dipakai (contoh: nama@gmail.com)');if(!e)return;
+ var u=J('vl_users',{});e=e.trim().toLowerCase();if(!u[e]){u[e]={n:e.split('@')[0],p:''};S('vl_users',u)}login(e,u[e].n)};
+function login(e,n){user={e:e,n:n};S('vl_me',user);$('rnm').value=n;go('home')}
+window.out=function(){user=null;try{localStorage.removeItem('vl_me')}catch(e){}go('auth');tab('log')};
+function tabs(){$('tabs').innerHTML=Object.keys(D).map(function(k){return '<button class="btn '+(k==cat?'on':'')+'" data-c="setCat(\''+k+'\')">'+D[k][0]+' '+k+'</button>'}).join('')}
+window.setCat=function(k){cat=k;pg()};
+function pg(){tabs();$('pg').innerHTML=D[cat][2].map(function(p,i){var q=cart[p[0]]?cart[p[0]].q:0;
+ return '<div class="card p"><div class="em" data-c="det('+i+')" title="Lihat detail">'+D[cat][0]+'</div><small>'+cat+'</small><div><b>'+p[0]+'</b></div><div>'+R(p[1]*1000)+' ⭐5.0</div><div class="q"><button aria-label="kurangi" data-c="chg(\''+p[0]+'\','+p[1]+',-1)">−</button><b>'+q+'</b><button aria-label="tambah" data-c="chg(\''+p[0]+'\','+p[1]+',1)">+</button></div><button class="btn sm" style="margin-top:8px" data-c="det('+i+')">Detail</button></div>'}).join('');bar()}
+window.chg=function(n,p,d){var c=cart[n]||{q:0,p:p*1000};c.q+=d;if(Math.max(c.q,0)===0)delete cart[n];else cart[n]=c;pg();if($('cart').classList.contains('on'))rc();if($('m-d').classList.contains('on'))$('m-d').classList.remove('on')};
+window.det=function(i){var p=D[cat][2][i];$('dc').innerHTML='<div class="em" style="font-size:5rem;cursor:default">'+D[cat][0]+'</div><small>'+cat+'</small><h2>'+p[0]+'</h2><p>'+D[cat][1]+'</p><p class="tot" style="margin:10px 0">'+R(p[1]*1000)+' · ⭐5.0</p><div class="q"><button data-c="chg(\''+p[0]+'\','+p[1]+',-1);det('+i+')">−</button><b>'+(cart[p[0]]?cart[p[0]].q:0)+'</b><button data-c="chg(\''+p[0]+'\','+p[1]+',1);det('+i+')">+</button></div><br><button class="btn" data-c="mod(\'d\',0)">Selesai</button>';$('m-d').classList.add('on')};
+window.mod=function(i,s){$('m-'+i).classList.toggle('on',s!==0)};
+function tot(){var n=0,t=0;for(var k in cart){n+=cart[k].q;t+=cart[k].q*cart[k].p}return[n,t]}
+function bar(){var T=tot();$('bar').classList.toggle('on',user?(T[0]?$('home').classList.contains('on'):false):false);$('bt').textContent=T[0]+' item · '+R(T[1])}
+function rc(){var T=tot();$('cl').innerHTML=T[0]?Object.keys(cart).map(function(k){var c=cart[k];return '<div class="row"><span><b>'+k+'</b><br>'+R(c.p)+' × '+c.q+'</span><span class="q"><button data-c="chg(\''+k+'\','+c.p/1000+',-1)">−</button><b>'+c.q+'</b><button data-c="chg(\''+k+'\','+c.p/1000+',1)">+</button></span><b>'+R(c.p*c.q)+'</b></div>'}).join('')+'<div class="row tot"><span>Total ('+T[0]+' item)</span><span>'+R(T[1])+'</span></div>':'<p>Keranjang masih kosong. <a style="cursor:pointer;font-weight:700" data-c="go(\'home\',\'menu\')">Pilih menu</a></p>'}
+window.toPay=function(){if(!tot()[0])return $('ce').textContent='Pilih menu dulu.';
+ if(!$('kc').value.trim()||!$('kl').value.trim()||!$('ad').value.trim())return $('ce').textContent='Kecamatan, kelurahan, dan alamat detail wajib diisi.';
+ $('ce').textContent='';order={id:'VLN'+Date.now().toString().slice(-6),items:JSON.parse(JSON.stringify(cart)),total:tot()[1],addr:$('ad').value+', Kel. '+$('kl').value+', Kec. '+$('kc').value+', '+$('wl').value,m:''};
+ $('ps').innerHTML='<b>Pesanan '+order.id+'</b>'+Object.keys(order.items).map(function(k){var c=order.items[k];return '<div class="row"><span>'+k+' × '+c.q+'</span><span>'+R(c.p*c.q)+'</span></div>'}).join('')+'<div class="row tot"><span>Total bayar</span><span>'+R(order.total)+'</span></div>';
+ go('pay');pt('ew',document.querySelector('#pay .tabs .btn'))};
+window.pt=function(t,b){document.querySelectorAll('#pay .tabs .btn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+ var L={ew:['GoPay','OVO','DANA','ShopeePay','LinkAja'],bk:['BCA','Mandiri','BNI','BRI','CIMB','Permata']};
+ if(t=='qr'){$('pm').innerHTML='<div class="card c"><b>Scan QRIS</b><div id="qr"></div><label>Buka dengan aplikasi</label><select id="qa" data-ch="mkqr()">'+['GoPay','OVO','DANA','ShopeePay','LinkAja','m-BCA','Livin by Mandiri','BNI Mobile','BRImo'].map(function(a){return '<option>'+a+'</option>'}).join('')+'</select><p class="tot" style="margin:10px 0">Total: '+R(order.total)+'</p><p style="font-size:.8rem">Demo: QR berisi tautan pesanan. QRIS asli memerlukan payment gateway (Midtrans/Xendit).</p><br><button class="btn" data-c="done(\'QRIS\')">Saya sudah bayar</button></div>';mkqr();return}
+ $('pm').innerHTML='<div class="pay">'+L[t].map(function(x){return '<button class="btn" data-c="selp(this)">'+x+'</button>'}).join('')+'</div><p class="tot" style="margin:14px 0">Total: '+R(order.total)+'</p><p class="err" id="pe"></p><button class="btn" data-c="done()">Bayar sekarang</button>'};
+window.selp=function(b){document.querySelectorAll('#pm .pay .btn').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel')};
+window.mkqr=function(){var q=$('qr');q.innerHTML='';var txt='https://velune.example/pay?order='+order.id+'&amt='+order.total+'&app='+encodeURIComponent($('qa').value);
+ if(window.QRCode)new QRCode(q,{text:txt,width:180,height:180});else q.textContent=txt};
+window.done=function(m){if(!m){var s=document.querySelector('#pm .sel');if(!s)return $('pe').textContent='Pilih metode pembayaran dulu.';m=s.textContent}
+ order.m=m;order.t=new Date().toLocaleString('id-ID');S('vl_order',order);cart={};pg();
+ $('ok').innerHTML='<div class="c"><div style="font-size:3.5rem">✅</div><h2>Successful Payment</h2></div><p>Order <b>'+order.id+'</b> · '+order.t+'</p>'+Object.keys(order.items).map(function(k){var c=order.items[k];return '<div class="row"><span>'+k+' × '+c.q+'</span><span>'+R(c.p*c.q)+'</span></div>'}).join('')+'<div class="row tot"><span>Total dibayar</span><span>'+R(order.total)+'</span></div><p>Metode: '+m+'</p><p>Diantar ke: '+order.addr+'</p><br><div class="c"><button class="btn" style="background:var(--n);color:var(--y)" data-c="mod(\'ok\',0);go(\'track\');run()">Lacak pesanan</button></div>';mod('ok')};
+function trk(){var o=J('vl_order',null);order=order||o;if(o)$('ti').innerHTML='<b>Pesanan '+o.id+'</b><br>📍 '+o.addr}
+function stage(n){var s=$('st').children;for(var i=0;i!=s.length;i++)s[i].className=['d','d','d','d'].slice(0,n+1)[i]||'';$('dv').classList.toggle('run',n==2)}
+window.run=function(){trk();tm.forEach(clearTimeout);tm=[];$('dv').style.left='2%';stage(0);
+ tm.push(setTimeout(function(){stage(1)},4000),setTimeout(function(){stage(2);$('dv').style.left='2%';setTimeout(function(){$('dv').style.left='78%'},50)},8000),setTimeout(function(){stage(3);$('dv').classList.remove('run')},21000))};
+window.cs=function(){if(!$('cn').value.trim()||!$('cx').value.trim()||!$('cd').value)return $('cr').textContent='Lengkapi nama, tanggal, dan detail custom.';
+ var l=J('vl_custom',[]);l.push({n:$('cn').value,p:$('cp').value,d:$('cd').value,x:$('cx').value});S('vl_custom',l);$('cr').textContent='';mod('cw',0);
+ $('ok').innerHTML='<div class="c"><div style="font-size:3rem">🎂</div><h2>Pesanan custom terkirim</h2><p>Tim Velune akan menghubungimu. Ingat: pesan minimal H-7.</p><br><button class="btn" data-c="mod(\'ok\',0)">Oke</button></div>';mod('ok')};
+window.wa=function(){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Halo Velune, saya ingin pesan custom dessert. Nama: '+(user?user.n:'')+'. Detail: '),'_blank')};
+window.gm=function(){location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Pesanan Custom Velune')+'&body='+encodeURIComponent('Halo Velune,\n\nSaya ingin pesan custom.\nNama: '+(user?user.n:'')+'\nPaket:\nTanggal acara:\nDetail:\n')};
+function stars(){$('stars').innerHTML=[1,2,3,4,5].map(function(i){return '<button class="star '+(Array(rate+1).join('x').charAt(i-1)?'on':'')+'" aria-label="'+i+' bintang" data-c="rate='+i+';setRate('+i+')">★</button>'}).join('')}
+window.setRate=function(i){rate=i;stars()};
+window.rev=function(){if(!rate)return $('re').textContent='Pilih bintang dulu.';if(!$('rt').value.trim())return $('re').textContent='Tulis sedikit ceritamu.';
+ var l=J('vl_rev',[]);l.unshift({n:$('rnm').value||'Pelanggan',r:rate,t:$('rt').value});S('vl_rev',l);$('rt').value='';rate=0;$('re').textContent='';rr()};
+function rr(){stars();var l=J('vl_rev',[{n:'Alya',r:5,t:'Matcha Latte-nya enak, tidak terlalu manis!'},{n:'Rafi',r:5,t:'Burnt cheesecake favoritku. Driver cepat sampai.'}]);
+ $('rl').innerHTML=l.map(function(x){return '<div class="card"><b>'+esc(x.n)+'</b><div style="color:var(--o)">'+'★'.repeat(x.r)+'☆'.repeat(5-x.r)+'</div><p>'+esc(x.t)+'</p></div>'}).join('')}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+window.swap=function(){tab(mode=='reg'?'log':'reg')};
+function dispatch(s,el){s.split(';').forEach(function(st){var m=st.match(/^\s*([a-zA-Z]+)\((.*)\)\s*$/);if(!m)return;var a=[];m[2].replace(/'([^']*)'|(-?\d+)|(this)/g,function(x,s1,n){a.push(s1!==undefined?s1:(n!==undefined?+n:el))});window[m[1]].apply(null,a)})}
+var root=$('vl');
+root.addEventListener('click',function(e){var t=e.target.closest('[data-c]');if(t)dispatch(t.getAttribute('data-c'),t)});
+root.addEventListener('change',function(e){var t=e.target.closest('[data-ch]');if(t)dispatch(t.getAttribute('data-ch'),t)});
+pg();if(user){$('rnm').value=user.n;go('home')}
+})();
+</script>
